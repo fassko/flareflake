@@ -30,8 +30,7 @@ export function MarketView({ snow, snowError }: { snow?: LiveSnow; snowError?: s
           rel="noreferrer"
         >
           first Christmas tree
-        </a>
-        . In 1510 the Brotherhood of Blackheads raised one in Town Hall Square, danced around it, and burned it.
+        </a>. In 1510 the Brotherhood of Blackheads raised one in Town Hall Square, danced around it, and burned it.
       </p>
       <div className="board">
         <p className="pot">
