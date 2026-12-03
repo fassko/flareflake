@@ -136,7 +136,9 @@ a:hover { color: var(--flare-hot); }
   transform: rotate(0.8deg);
 }
 
-.play span { color: #e62058; line-height: 1.3; }
+.play-mark { color: #e62058; line-height: 1.3; flex: none; }
+
+.play span:last-child { min-width: 0; color: var(--night); }
 
 .board { display: grid; gap: 1rem; margin: 1.3rem 0 0; }
 

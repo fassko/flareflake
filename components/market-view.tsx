@@ -22,15 +22,19 @@ export function MarketView({ snow, snowError }: { snow?: LiveSnow; snowError?: s
         A flake is a stake of faucet USDT0 on Coston2. The amount is public. The yes or no stays sealed until the thaw.
       </p>
       <p className="play">
-        <span aria-hidden="true">❆</span>
-        Rīga claims the{" "}
-        <a
-          href="https://en.wikipedia.org/wiki/Christmas_tree#Possible_predecessors"
-          target="_blank"
-          rel="noreferrer"
-        >
-          first Christmas tree
-        </a>. In 1510 the Brotherhood of Blackheads raised one in Town Hall Square, danced around it, and burned it.
+        <span className="play-mark" aria-hidden="true">
+          ❆
+        </span>
+        <span>
+          Rīga claims the{" "}
+          <a
+            href="https://en.wikipedia.org/wiki/Christmas_tree#Possible_predecessors"
+            target="_blank"
+            rel="noreferrer"
+          >
+            first Christmas tree
+          </a>. In 1510 the Brotherhood of Blackheads raised one in Town Hall Square, danced around it, and burned it.
+        </span>
       </p>
       <div className="board">
         <p className="pot">
