@@ -23,7 +23,15 @@ export function MarketView({ snow, snowError }: { snow?: LiveSnow; snowError?: s
       </p>
       <p className="play">
         <span aria-hidden="true">❆</span>
-        Rīga claims the first Christmas tree. In 1510 the Brotherhood of Blackheads raised one in Town Hall Square, danced around it, and burned it.
+        Rīga claims the{" "}
+        <a
+          href="https://en.wikipedia.org/wiki/Christmas_tree#Possible_predecessors"
+          target="_blank"
+          rel="noreferrer"
+        >
+          first Christmas tree
+        </a>
+        . In 1510 the Brotherhood of Blackheads raised one in Town Hall Square, danced around it, and burned it.
       </p>
       <div className="board">
         <p className="pot">
