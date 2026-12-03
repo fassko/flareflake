@@ -61,11 +61,22 @@ a:hover { color: var(--flare-hot); }
 }
 
 .mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   font-family: var(--font-serif), "Source Serif 4", serif;
   font-weight: 600;
   font-size: 1.7rem;
   color: var(--ink);
   text-decoration: none;
+}
+
+.mark img {
+  width: 2.45rem;
+  height: 2.45rem;
+  border-radius: 0.4rem;
+  box-shadow: 3px 3px 0 var(--flare-soft);
+  transform: rotate(-7deg);
 }
 
 .where { margin: 0; color: var(--muted); }
@@ -523,7 +534,7 @@ input[type="text"], input:not([type="radio"]) {
 @media (prefers-reduced-motion: reduce) {
   .falling { animation: none; opacity: 0; }
   .flakes li, .flakes li:nth-child(even), .flakes li:hover, .stamp,
-  .pot, .chips li, .observe, .play, .nav a, .contract,
+  .pot, .chips li, .observe, .play, .nav a, .contract, .mark img,
   .seal .card, .seal li:nth-child(even) .card, .seal .dot, .prose p:nth-of-type(even) { transform: none; }
 }
 

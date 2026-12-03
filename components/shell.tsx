@@ -31,6 +31,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <header className="top">
           <div>
             <Link href="/" className="mark">
+              <img src="/flareflake-logo.jpg" alt="" width={44} height={44} />
               FlareFlake
             </Link>
             <p className="where">Rīga, Christmas 2026</p>
