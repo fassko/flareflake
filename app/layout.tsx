@@ -12,9 +12,24 @@ const serif = Source_Serif_4({
   variable: "--font-serif",
 });
 
+const description = "A sealed stake on whether Rīga has snow on Christmas morning.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://flareflake.vercel.app"),
   title: "FlareFlake",
-  description: "A sealed stake on whether Rīga has snow on Christmas morning.",
+  description,
+  openGraph: {
+    title: "FlareFlake",
+    description,
+    url: "/",
+    siteName: "FlareFlake",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "FlareFlake",
+    description,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
